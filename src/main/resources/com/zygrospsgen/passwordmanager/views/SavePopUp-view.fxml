@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="304.0" prefWidth="269.0" style="-fx-background-color: #b3acac;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.zygrospsgen.passwordmanager.Controller">
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+   <cursor>
+      <Cursor fx:constant="DEFAULT" />
+   </cursor>
+   <top>
+       <HBox prefHeight="45.0" prefWidth="254.0" BorderPane.alignment="CENTER">
+           <Label prefHeight="50.0" prefWidth="255.0" text="Please Enter Your Details" textAlignment="JUSTIFY">
+              <font>
+                  <Font size="23.0" />
+              </font>
+           </Label>
+       </HBox>
+   </top>
+   <center>
+       <VBox maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="247.0" prefWidth="249.0" BorderPane.alignment="CENTER">
+           <Label text="Username :" textAlignment="JUSTIFY">
+              <font>
+                  <Font size="22.0" />
+              </font>
+           </Label>
+           <TextField fx:id="passwordUsername" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="25.0" prefWidth="258.0" />
+           <Label textAlignment="JUSTIFY">
+              <font>
+                  <Font size="22.0" />
+              </font>
+           </Label>
+           <Label text="Site Name:" textAlignment="JUSTIFY">
+              <font>
+                  <Font size="22.0" />
+              </font>
+           </Label>
+           <TextField fx:id="PasswordSiteName" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="26.0" prefWidth="257.0" />
+           <Button fx:id="SaveButton" mnemonicParsing="false" onAction="#savePassword" text="Save" />
+       </VBox>
+   </center>
+   <bottom>
+      <Button fx:id="ReturnButton" mnemonicParsing="false" onAction="#goToPasswordGenerator" onMouseDragOver="#infoDisReturnButton" text="Return" BorderPane.alignment="CENTER" />
+   </bottom>
+</BorderPane>

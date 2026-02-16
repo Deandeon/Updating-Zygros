@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="600" prefWidth="800" style="-fx-background-color: black;" xmlns="http://javafx.com/javafx/22.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.zygrospsgen.passwordmanager.Controller">
+
+    <center>
+        <VBox alignment="CENTER" spacing="10">
+            <Label style="-fx-font-size: 32; -fx-text-fill: white; -fx-font-weight: bold;" text="ZYGROS PASSWORD GENERATOR" textFill="#2da6ae" />
+            <Label style="-fx-font-size: 14; -fx-text-fill: gray;" text="by Dave Orhin" textFill="#24aea5"/>
+            <Button onAction="#goToPasswordGenerator" style="-fx-background-color: teal; -fx-text-fill: white; -fx-font-size: 16;" text="Enter" />
+        </VBox>
+    </center>
+
+</BorderPane>
